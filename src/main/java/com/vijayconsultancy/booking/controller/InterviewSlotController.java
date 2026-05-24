@@ -19,7 +19,7 @@ import java.util.List;
  */
 @RestController
 @RequestMapping("/api/slots")
-@CrossOrigin(origins = {"http://localhost:3000", "http://localhost:5173", "https://your-frontend.vercel.app"})
+@CrossOrigin(origins = {"http://localhost:3000", "http://localhost:5173", "https://vijay-consultancy.vercel.app"})
 public class InterviewSlotController {
 
     private static final Logger logger = LoggerFactory.getLogger(InterviewSlotController.class);
